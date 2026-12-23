@@ -7,6 +7,8 @@
 - **[Classification d'images](https://github.com/admm7/Transfer-Learning-Image-Classification)** : reconnaissance de 6 animaux avec un modèle ResNet18 pré-entraîné (PyTorch)
 - **[Prédiction de prix de maisons](https://github.com/admm7/housing-adam-saidane)** : microservices avec Kafka, Flask, PostgreSQL et Docker
 - **[FitQuest](https://github.com/admm7/FitQuest-Project_IA)** : application web de suivi sport et nutrition (React, Node.js, MongoDB)
+- **[Ferme urbaine connectée](https://github.com/admm7/ferme-urbaine-connectee)** : supervision de capteurs simulés et détection d'anomalies, projet de groupe (FastAPI, PostgreSQL, Docker)
+- **[Gestion universitaire](https://github.com/admm7/gestion-universitaire-php)** : site de gestion des étudiants, des notes et de l'emploi du temps (PHP, MySQL)
 
 ## Compétences
 
