@@ -1,0 +1,18 @@
+# Adam Saidane
+
+Élève ingénieur en 1re année à l'EPITA, je recherche un **contrat d'apprentissage en IA / data à partir de septembre 2027**.
+
+## Mes projets
+
+- **[Classification d'images](https://github.com/admm7/Transfer-Learning-Image-Classification)** : reconnaissance de 6 animaux avec un modèle ResNet18 pré-entraîné (PyTorch)
+- **[Prédiction de prix de maisons](https://github.com/admm7/housing-adam-saidane)** : microservices avec Kafka, Flask, PostgreSQL et Docker
+- **[FitQuest](https://github.com/admm7/FitQuest-Project_IA)** : application web de suivi sport et nutrition (React, Node.js, MongoDB)
+
+## Compétences
+
+Python, C, SQL, JavaScript · PyTorch, FastAPI, Flask, React, Node.js · Docker, Kubernetes, Git, Linux
+
+## Formation
+
+- EPITA, cycle ingénieur en informatique (2026 - 2029)
+- Griffith College Dublin, BSc in Computing Science, mention Distinction (2026)
