@@ -16,3 +16,4 @@ Python, C, SQL, JavaScript · PyTorch, FastAPI, Flask, React, Node.js · Docker,
 
 - EPITA, cycle ingénieur en informatique (2026 - 2029)
 - Griffith College Dublin, BSc in Computing Science, mention Distinction (2026)
+- IA Institut by EPITA, Bachelor IA & Data (2023 - 2026)
