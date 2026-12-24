@@ -4,6 +4,7 @@
 
 ## Mes projets
 
+- **[Assistant vocal RAG](https://github.com/admm7/rag-llama-tts)** : répond à l'écrit et à l'oral aux questions sur un PDF, avec des modèles en local (FastAPI, ChromaDB, Ollama, Docker)
 - **[Classification d'images](https://github.com/admm7/Transfer-Learning-Image-Classification)** : reconnaissance de 6 animaux avec un modèle ResNet18 pré-entraîné (PyTorch)
 - **[Prédiction de prix de maisons](https://github.com/admm7/housing-adam-saidane)** : microservices avec Kafka, Flask, PostgreSQL et Docker
 - **[FitQuest](https://github.com/admm7/FitQuest-Project_IA)** : application web de suivi sport et nutrition (React, Node.js, MongoDB)
