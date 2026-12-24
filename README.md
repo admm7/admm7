@@ -1,6 +1,6 @@
 # Adam Saidane
 
-Élève ingénieur en 1re année à l'EPITA, je recherche un **contrat d'apprentissage en IA / data à partir de septembre 2027**.
+Étudiant en 1re année de cycle ingénieur à l'EPITA, je recherche un **contrat d'apprentissage en IA / data à partir de septembre 2027**.
 
 ## Mes projets
 
